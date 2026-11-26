@@ -1,0 +1,1 @@
+Mətn daxilindəki şəkillər
